@@ -1,0 +1,66 @@
+{
+  "protocol": "faithful-kaggle-parallel-v2",
+  "comparison_note": "PwC references are NOT a controlled head-to-head: context/scorer differ. unique_token_overlap_f1 is NOT evidence span F1.",
+  "base": {
+    "n_rows": 2091,
+    "n_evidence_rows": 1188,
+    "complete": true,
+    "verdict_accuracy": 0.555714968914395,
+    "macro_f1": 0.4593278975150333,
+    "json_decoded_pct": 98.08703969392636,
+    "valid_verdict_extraction_pct": 97.46532759445242,
+    "hypothesis_id_match_pct": 97.46532759445242,
+    "strict_entire_output_schema_pct": 49.35437589670014,
+    "output_limit_hit_pct": 0.5260640841702535,
+    "strict_all_verbatim_full_document_pct": 35.35353535353536,
+    "strict_all_verbatim_visible_document_pct": 35.35353535353536,
+    "normalized_all_quotes_match_pct": 50.67340067340067,
+    "unique_token_overlap_f1": 0.37874307409158575,
+    "pwc_compatible_evidence_span_f1": null,
+    "evidence_note": "Unique-token overlap is NOT PwC pooled span F1. Exact PwC scorer not reproduced."
+  },
+  "tuned": {
+    "n_rows": 2091,
+    "n_evidence_rows": 1188,
+    "complete": true,
+    "verdict_accuracy": 0.8550932568149211,
+    "macro_f1": 0.8217004379716025,
+    "json_decoded_pct": 96.5088474414156,
+    "valid_verdict_extraction_pct": 96.5088474414156,
+    "hypothesis_id_match_pct": 96.5088474414156,
+    "strict_entire_output_schema_pct": 87.03969392635103,
+    "output_limit_hit_pct": 1.3390722142515543,
+    "strict_all_verbatim_full_document_pct": 52.02020202020202,
+    "strict_all_verbatim_visible_document_pct": 52.02020202020202,
+    "normalized_all_quotes_match_pct": 73.48484848484848,
+    "unique_token_overlap_f1": 0.6436411925024084,
+    "pwc_compatible_evidence_span_f1": null,
+    "evidence_note": "Unique-token overlap is NOT PwC pooled span F1. Exact PwC scorer not reproduced."
+  },
+  "paired_contract_bootstrap_95ci": {
+    "base_accuracy": [
+      0.5318029650884745,
+      0.5791606886657101
+    ],
+    "base_macro_f1": [
+      0.4352999870851857,
+      0.48171582612228464
+    ],
+    "tuned_accuracy": [
+      0.8417025346724055,
+      0.8689622190339551
+    ],
+    "tuned_macro_f1": [
+      0.8016980528980053,
+      0.8417490767520057
+    ],
+    "paired_accuracy_gain": [
+      0.27020564323290297,
+      0.3290291726446676
+    ],
+    "paired_macro_f1_gain": [
+      0.329942917034698,
+      0.3953428628250763
+    ]
+  }
+}
